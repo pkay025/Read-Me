@@ -17,7 +17,7 @@
 
 ## Featured Projects
 
-### Linux Administration Lab
+### Linux Administration La
 
 A hands-on Linux administration portfolio covering practical system
 administration tasks such as:
