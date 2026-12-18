@@ -23,7 +23,7 @@ A hands-on Linux administration portfolio covering practical system
 administration tasks such as:
 
 - User and group management
-- File permissions
+- File permission
 - Storage and filesystems
 - Networking
 - Processes and services
